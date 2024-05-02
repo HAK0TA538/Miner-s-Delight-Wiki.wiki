@@ -1,1 +1,1 @@
-Items
+Miner's Delight
