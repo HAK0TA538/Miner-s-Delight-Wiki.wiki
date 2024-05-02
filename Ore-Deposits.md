@@ -13,4 +13,6 @@ Ore Deposits are overworld structures found in the following biomes:
 - Taigas
 - Any Plains biome
 
+
+
 ![5d63bfc331195c17f65e9409487da86b2020a65d](https://github.com/HAK0TA538/Miner-s-Delight-Wiki/assets/118496414/e9f3a756-0162-4ae4-a5d6-32a1f2a0c271)
