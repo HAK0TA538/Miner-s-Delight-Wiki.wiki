@@ -11,3 +11,5 @@ The Reinforced Drill can also be used as a weapon! It only does half a heart of 
 
 
 Crafting the reinforced drill will unlock the recipe for the Electric Drill and Creeper Alarm
+
+![2024-05-02_16 29 28](https://github.com/HAK0TA538/Miner-s-Delight-Wiki/assets/118496414/804770f6-b19b-425a-861d-ce4b3c19c6d7)
