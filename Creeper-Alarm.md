@@ -4,7 +4,7 @@ The Creeper alarm is a small radar item that alarms you when a creeper is nearby
 
 ## Usage
 
-Simply holding the alarm in your inventory is enough to trigger its functionality, it will beep once every second if a creeper is within 13-7 blocks, and beep 3 times every second if a creeper is within 6.9 blocks or less. This can be used to find nearby cave systems easier by following the beeps, or just to keep on hand to make sure you don't get surprise attacked and lose your things
+Simply holding the alarm in your inventory is enough to trigger its functionality, it will beep once every second if a creeper is within 13-7 blocks, and 4 times every second if a creeper is within 6.9 blocks or less. This can be used to find nearby cave systems easier by following the beeps, or just to keep on hand to make sure you don't get surprise attacked and lose your things
 
 Crafting a Creeper alarm will trigger the "Creeper's Begone" Advancement
 
