@@ -10,3 +10,5 @@ Holding Right-Click with the drill in your mainhand will mine a 4x4 square infro
 The Electric Drill can also be used as a weapon, and is twice as effective as the reinforced drill, doing a full heart of damage each hit, having no cooldown.
 
 Crafting the reinforced drill will unlock the recipe for the Mining Turtle and Turtle Remote
+
+![2024-05-01_21 24 40](https://github.com/HAK0TA538/Miner-s-Delight-Wiki/assets/118496414/4dceeb3f-15a8-4697-a867-ca97afbdb67b)
