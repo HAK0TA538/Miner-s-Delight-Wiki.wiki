@@ -1,4 +1,4 @@
-# Reinforced Drill
+# Coal Drill
 
 The Reinforced Drill is the first-tier drill in Miner's Delight, crafted with an iron block, 2 smooth stone slabs, a piece of iron, and a stick. With an iron tip
 
