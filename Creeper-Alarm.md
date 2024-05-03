@@ -8,9 +8,4 @@ Simply holding the alarm in your inventory is enough to trigger its functionalit
 
 Crafting a Creeper alarm will trigger the "Creeper's Begone" Advancement
 
-### Sounds
-
-[creeper_near.mp3](creeper_near.mp3)
-
-
 ![2024-05-02_16 43 29](https://github.com/HAK0TA538/Miner-s-Delight-Wiki/assets/118496414/7ced3874-5e35-467f-9a4e-f5525fd3ec25)
