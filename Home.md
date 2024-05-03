@@ -23,3 +23,8 @@ Added Turtle Modules
 
 Added Ore Deposit Structure
 
+*V1.1 Release*
+
+Added Smithed Compatibility
+
+Renamed Reinforced Drill to Coal Drill
